@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Crítica visual dos filmes Planeta dos Macacos, Gente Grande e Superman."
+    />
+    <title>Cinema em Foco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Cinema em Foco - início">
+        <span class="brand-mark">CF</span>
+        <span>Cinema em Foco</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#analises">Análises</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">Guia de crítica</p>
+          <h1>Três mundos.<br /><em>Três opiniões.</em></h1>
+          <p class="hero-text">
+            Uma leitura direta sobre o que cada filme acerta, onde tropeça e por que
+            continua relevante.
+          </p>
+          <a class="hero-button" href="#analises">
+            Ver análises
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustração de rolo de filme">
+          <div class="film-ring ring-back"></div>
+          <div class="film-ring ring-front">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="film-hole"></div>
+          <div class="ticket">
+            <span>ADMISSÃO</span>
+            <strong>3</strong>
+            <small>ANÁLISES</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="analysis-section" id="analises">
+        <div class="section-heading">
+          <p class="eyebrow">O que funciona e o que não funciona</p>
+          <h2>Análises rápidas</h2>
+        </div>
+
+        <div class="movie-grid">
+          <article class="movie-card" data-theme="ape">
+            <button class="card-summary" type="button" aria-expanded="false">
+              <div class="poster poster-ape" role="img" aria-label="Ilustração artística de um macaco">
+                <div class="sun"></div>
+                <div class="mountains"></div>
+                <div class="ape-silhouette">
+                  <div class="ape-head"></div>
+                  <div class="ape-body"></div>
+                </div>
+                <span class="poster-year">1968 / 2011 / 2014</span>
+              </div>
+              <div class="card-info">
+                <div>
+                  <p class="card-number">01</p>
+                  <h3>Planeta dos Macacos</h3>
+                </div>
+                <span class="toggle" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="card-details">
+              <div class="points">
+                <h4>Pontos fortes</h4>
+                <ul>
+                  <li>Ideias sobre poder, ciência e preconceito.</li>
+                  <li>Forte reviravolta e personagens marcantes.</li>
+                  <li>A trilogia moderna entrega ótima evolução visual.</li>
+                </ul>
+              </div>
+              <div class="points negative">
+                <h4>Pontos fracos</h4>
+                <ul>
+                  <li>Algumas continuações repetem fórmulas e conflitos.</li>
+                  <li>O ritmo pode ser lento em versões mais antigas.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card" data-theme="grown">
+            <button class="card-summary" type="button" aria-expanded="false">
+              <div class="poster poster-grown" role="img" aria-label="Ilustração de amigos em frente à natureza">
+                <div class="lake-sun"></div>
+                <div class="lake"></div>
+                <div class="grown-friends">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="poster-year">2010 / 2013</span>
+              </div>
+              <div class="card-info">
+                <div>
+                  <p class="card-number">02</p>
+                  <h3>Gente Grande</h3>
+                </div>
+                <span class="toggle" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="card-details">
+              <div class="points">
+                <h4>Pontos fortes</h4>
+                <ul>
+                  <li>Química natural entre o elenco principal.</li>
+                  <li>Humor leve sobre amizade e nostalgia.</li>
+                  <li>Momentos emocionais simples e acessíveis.</li>
+                </ul>
+              </div>
+              <div class="points negative">
+                <h4>Pontos fracos</h4>
+                <ul>
+                  <li>Piadas previsíveis e repetidas em partes.</li>
+                  <li>Estrutura dispersa e poucas surpresas.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card" data-theme="superman">
+            <button class="card-summary" type="button" aria-expanded="false">
+              <div class="poster poster-superman" role="img" aria-label="Ilustração de um super-herói voando">
+                <div class="cloud cloud-one"></div>
+                <div class="cloud cloud-two"></div>
+                <div class="city"></div>
+                <div class="hero-shield">S</div>
+                <div class="superman-silhouette"></div>
+                <span class="poster-year">1978 / 2025</span>
+              </div>
+              <div class="card-info">
+                <div>
+                  <p class="card-number">03</p>
+                  <h3>Superman</h3>
+                </div>
+                <span class="toggle" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="card-details">
+              <div class="points">
+                <h4>Pontos fortes</h4>
+                <ul>
+                  <li>Ideal clássico de esperança e responsabilidade.</li>
+                  <li>Identidade visual e impacto cultural duradouros.</li>
+                  <li>Versões recentes ampliam emoção e humanidade.</li>
+                </ul>
+              </div>
+              <div class="points negative">
+                <h4>Pontos fracos</h4>
+                <ul>
+                  <li>Poder quase ilimitado reduz o suspense.</li>
+                  <li>Algumas adaptações têm ritmo ou tom inconsistentes.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="sobre">
+        <p class="eyebrow">Sobre a seleção</p>
+        <p>
+          Uma coleção voltada a filmes que representam gêneros muito diferentes:
+          ficção científica, comédia e super-herói.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
